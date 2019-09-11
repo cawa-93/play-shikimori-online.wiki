@@ -40,4 +40,4 @@
 - [Купите автору чашечку кофе](https://www.patreon.com/bePatron?u=18212353&utm_source=GitHub&utm_medium=FAQ&utm_campaign=play-shikimori-online&utm_content=Купите%20автору%20чашечку%20кофе).
 
 ## Какие горячие клавиши поддерживаются?
-Список поддерживаемых горячих клавиш
+[Список поддерживаемых горячих клавиш и жестов](https://github.com/cawa-93/play-shikimori-online/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B3%D0%BE%D1%80%D1%8F%D1%87%D0%B8%D1%85-%D0%BA%D0%BB%D0%B0%D0%B2%D0%B8%D1%88-%D0%B8-%D0%B6%D0%B5%D1%81%D1%82%D0%BE%D0%B2)
